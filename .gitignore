@@ -1,0 +1,34 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Datasets and archives (too large for Git; regenerate via src/preprocess_dmr.py)
+*.zip
+data/raw/*
+!data/raw/.gitkeep
+data/processed/train/
+data/processed/val/
+data/processed/test/
+data/processed_old/
+
+# Large model checkpoints (ViT ~985 MB exceeds GitHub 100 MB limit)
+*.pth
+*.safetensors
+!results/qml_results/models/best_cnn_qml_model.pth
+
+# Training logs & local temporary outputs
+results/logs/*
+!results/logs/.gitkeep
+results/qml_results/logs/
+results/test_metrics.json
+results/training_results.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
