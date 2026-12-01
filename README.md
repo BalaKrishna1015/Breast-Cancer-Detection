@@ -1,7 +1,7 @@
 # Breast Cancer Detection via Thermography: ViT vs. Hybrid Quantum-Classical ML
 
-**Project ID:** ID4801-P085  
-**Authors:** B. Lepakshi Kalyan & K. Bala Krishna  
+**Project ID:** ID4801-P150  
+**Authors:** [B. Lepakshi Kalyan](https://github.com/lepakshikalyan) & [K. Bala Krishna](https://github.com/BalaKrishna1015)  
 **Mentor:** Dr. M. Sabarimalai Manikandan (IIT Palakkad)
 
 Binary classification (**Benign** vs. **Malignant**) of segmented breast infrared thermograms from the **DMR-IR benchmark**, comparing a classical **Vision Transformer (ViT-Base/16)** against a **Hybrid CNN-Quantum Machine Learning (CNN-QML)** classifier implemented natively in PyTorch.
